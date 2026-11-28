@@ -55,3 +55,13 @@
 - Notifications: Discord webhook for success and failure; failures include the error message.
 - Model versioning: timestamped folders plus latest.txt, with metrics.json beside each bundle.
 - Limitation: the API loads the model once at startup, so it needs a restart to pick up a new version.
+
+
+
+## Drift and testing observations
+- Drift demo on ratings: random split PSI 0.0005 (no drift); oldest 80% vs newest 20% PSI 0.0833
+  (KS p ~ 0, but PSI under 0.1, so statistically detectable but practically small);
+  injected one-star shift PSI 1.9868 (flagged).
+- With 80k rows KS is oversensitive, so the drift flag uses PSI (limit 0.25).
+- pytest: 34 tests pass in about 3 s (data integrity, drift, performance gate, leakage guard, models, recommender, all API endpoints).
+- The leakage test encodes the Step 9 bug as a permanent regression guard.

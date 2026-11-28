@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Validation report</title><style>body{font-family:sans-serif;margin:2rem}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 10px}</style></head><body><h1 style='color:#1a7f37'>Validation gate: PASSED</h1>
+<p>Generated 2026-11-28 21:45:24 UTC</p>
+<h2>Data integrity</h2>
+<p>No problems found.</p>
+<h2>Drift: rating, oldest 80% vs newest 20%</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>ks_statistic</th>
+      <th>ks_pvalue</th>
+      <th>psi</th>
+      <th>drifted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>rating</td>
+      <td>0.043</td>
+      <td>0.0</td>
+      <td>0.0833</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Drift: model features, train vs test</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>ks_statistic</th>
+      <th>ks_pvalue</th>
+      <th>psi</th>
+      <th>drifted</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>user_mean</td>
+      <td>0.0281</td>
+      <td>0.0000</td>
+      <td>0.0030</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>user_count</td>
+      <td>0.0189</td>
+      <td>0.0000</td>
+      <td>0.0031</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>movie_mean</td>
+      <td>0.0145</td>
+      <td>0.0023</td>
+      <td>0.0048</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>movie_count</td>
+      <td>0.0237</td>
+      <td>0.0000</td>
+      <td>0.0037</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Model metrics (test set)</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metric</th>
+      <th>value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>n_test_rows</td>
+      <td>20168.0000</td>
+    </tr>
+    <tr>
+      <td>reg_rmse</td>
+      <td>0.8620</td>
+    </tr>
+    <tr>
+      <td>clf_accuracy</td>
+      <td>0.7157</td>
+    </tr>
+    <tr>
+      <td>clf_f1</td>
+      <td>0.7085</td>
+    </tr>
+    <tr>
+      <td>clf_roc_auc</td>
+      <td>0.7914</td>
+    </tr>
+    <tr>
+      <td>svd_rmse</td>
+      <td>0.9210</td>
+    </tr>
+  </tbody>
+</table></body></html>
